@@ -48,7 +48,7 @@ Response:
   "sync_by_default": true,
   "account_manager_id": "1",
   "account_manager_name": "amassi",
-  "account_manager_phone": "+971553668832",
+  "account_manager_phone": "+971553333333",
   "account_manager_email": "test@test.com",
   "synced_items_limit": 10,
   "featured_items_limit": 10,
@@ -68,7 +68,7 @@ Response:
 {
   "account_manager_id": "1",
   "account_manager_name": "amassi",
-  "account_manager_phone": "+971553668832",
+  "account_manager_phone": "+971553338833",
   "account_manager_email": "test@test.com"
 }
 ```
@@ -473,8 +473,8 @@ For now is `{ ok: true }`, but soon it will be the stored lead object.
 	"type": "EMAIL",
 	"lead_date": "2019-03-26T16:11:28Z",
 	"export_lead": false,
-	"email": "peter.hauszknecht@guidesmiths.com",
-	"name": "Péter Hauszknecht",
+	"email": "example@example.com",
+	"name": "Test name",
 	"phone": "+36301234567",
 	"message": "Hello! I'm interested in your BMW 523",
 	"ip": "79.122.121.136",
