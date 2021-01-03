@@ -106,5 +106,21 @@ Request body fields:
 | dealer_identifier    | string  | req     | unique id by dealer e.g Vin number     |
 | export_status        | string  | req     | Please see the values in config        |
 
+## Update an item status
+`PATCH http://staging.dubicars.com/api/dealers/:dealer_id/items/:item_id`
+
+Request body fields:
+
+| Field                | Type    | Opt/Req | Note                                   |
+|----------------------|---------|---------|----------------------------------------|
+| action               | string  | req     | (activate/pause/unpause/sold/unsold)   |
+
+
+
+## Get inventory. 
+`GET http://staging.dubicars.com/api/dealers/dealer_id/items`
+
+
+
 
 
