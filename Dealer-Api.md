@@ -48,6 +48,8 @@ Request body fields:
 | fuel                 | integer | req     | fuel id                                |
 | dealer_identifier    | string  | req     | unique id by dealer e.g Vin number     |
 | export_status        | string  | req     | Please see the values in config        |                                      
+| import_images        | boolean | opt     | true if the car has images             |
+| images               | array   | opt     | [{url: image_url1},{url: image_url2}]  |
 
 Response: 
 ```
@@ -105,6 +107,8 @@ Request body fields:
 | fuel                 | integer | req     | fuel id                                |
 | dealer_identifier    | string  | req     | unique id by dealer e.g Vin number     |
 | export_status        | string  | req     | Please see the values in config        |
+| import_images        | boolean | opt     | true if the car has images             |
+| images               | array   | opt     | [{url: image_url1},{url: image_url2}]  |
 
 ## Update an item status
 `PATCH http://staging.dubicars.com/api/dealers/:dealer_id/items/:item_id`
