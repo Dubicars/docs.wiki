@@ -23,10 +23,10 @@ This endpoint returns all the form fields and the meta data.
 
 Request body fields:
 
-| Field                | Type    | Opt/Req | Note                                   |
-|----------------------|---------|---------|----------------------------------------|
-| action               | string  | req     | set to `approve` always                |
-| body_type            | integer | req     | body_type id                           |
+| Field                | Type    | Opt/Req | Note                                   |Example   |
+|----------------------|---------|---------|----------------------------------------|----------|
+| action               | string  | req     | set to `approve` always                |          |
+| body_type            | integer | req     | body_type id                           |          |
 | year                 | integer | req     |                                        |
 | rear_wheel           | integer | opt     |                                        |
 | mode                 | string  | req     | `add` when adding new car              |
@@ -50,6 +50,8 @@ Request body fields:
 | export_status        | string  | req     | Please see the values in config        |                                      
 | import_images        | boolean | opt     | true if the car has images             |
 | images               | array   | opt     | [{url: image_url1},{url: image_url2}]  |
+| additional_info      | string  | opt     | additional model info                  | pass here the trim text  |
+| features             | object  | opt     | {"feature_group_id": {"feature_id":"1", "feature_id":"1"}, "feature_group_id": {"feature_id":"1"}}  | {"1": {"2":"1", "3":"1"}, "2": {"100":"1"}} |
 
 Response: 
 ```
@@ -81,8 +83,8 @@ Error Response:
 
 Request body fields:
 
-| Field                | Type    | Opt/Req | Note                                   |
-|----------------------|---------|---------|----------------------------------------|
+| Field                | Type    | Opt/Req | Note                                   |Example|
+|----------------------|---------|---------|----------------------------------------|-------|
 | action               | string  | req     | 23505                                  |
 | item_id              | integer | req     | set to `approve` always                |
 | body_type            | integer | req     | body_type id                           |
@@ -109,6 +111,8 @@ Request body fields:
 | export_status        | string  | req     | Please see the values in config        |
 | import_images        | boolean | opt     | true if the car has images             |
 | images               | array   | opt     | [{url: image_url1},{url: image_url2}]  |
+| additional_info      | string  | opt     | additional model info                  | pass here the trim text  |
+| features             | object  | opt     | {"feature_group_id": {"feature_id":"1", "feature_id":"1"}, "feature_group_id": {"feature_id":"1"}}  | {"1": {"2":"1", "3":"1"}, "2": {"100":"1"}} |
 
 ## Update an item status
 `PATCH http://staging.dubicars.com/api/dealers/:dealer_id/items/:item_id`
